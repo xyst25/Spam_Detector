@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# personal messages: never upload
+training_data.csv
+# downloaded datasets
+SMSSpamCollection
+spam.csv
